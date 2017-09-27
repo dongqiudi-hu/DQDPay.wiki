@@ -20,6 +20,8 @@
 
 `compile 'com.dongqiudi.library:DQDPay:0.0.3-SNAPSHOT'`
 
+`compile 'com.tencent.mm.opensdk:wechat-sdk-android-with-mta:+' //微信SDK`
+
 ## DQDPay API：
 获取DQDPay实例
 
